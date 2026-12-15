@@ -1,0 +1,37 @@
+{
+  "name": "wild-flip",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WILD FLIP - a 1v1 animal-powered, double-sided card duel.",
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c yellow,cyan \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test",
+    "icons": "node scripts/generate-icons.js"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^5.2.8",
+    "@fontsource/nunito": "^5.2.8",
+    "@phosphor-icons/react": "^2.1.10",
+    "express": "^5.1.0",
+    "framer-motion": "^12.23.26",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.4",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "concurrently": "^9.2.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}
